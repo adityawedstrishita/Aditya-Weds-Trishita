@@ -1653,19 +1653,22 @@
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl mx-auto">
+            <div class="grid gap-5 max-w-3xl mx-auto">
                 <div class="venue-card">
                     <div class="venue-emblem">🪔</div>
                     <span class="venue-side-badge" data-i18n="bride_side_badge">॥ পাত্রীপক্ষ ॥</span>
                     <h3 data-i18n="venue_bride_title">শুভ বিবাহ</h3>
                     <div class="venue-short-date" data-i18n="venue_bride_date">২৯ জানুয়ারী, ২০২৭ • সন্ধ্যে ৬:৩০ টা</div>
                     <p class="venue-short-addr" data-i18n="venue_bride_addr">উৎসর্গ, চণ্ডী, ২নং হল্ট, দক্ষিণ ২৪ পরগনা</p>
-                    <button type="button" class="venue-map-btn" onclick="openVenueMapModal('bride')" data-i18n="venue_map_btn">
+                    <!-- <button type="button" class="venue-map-btn" onclick="openVenueMapModal('bride')" data-i18n="venue_map_btn">
                         📍 লোকেশন ও ম্যাপ দেখুন
-                    </button>
+                    </button> -->
+                    <a href="https://www.google.com/maps?q=22.345275,88.270364"  class="venue-map-btn" onclick="openVenueMapModal('bride')" data-i18n="venue_map_btn">
+                        📍 লোকেশন ও ম্যাপ দেখুন
+                    </a>
                 </div>
 
-                <div class="venue-card">
+                <!-- <div class="venue-card">
                     <div class="venue-emblem">🌺</div>
                     <span class="venue-side-badge" data-i18n="groom_side_badge">॥ পাত্রপক্ষ ॥</span>
                     <h3 data-i18n="venue_groom_title">বৌভাত ও প্রীতিভোজ</h3>
@@ -1674,7 +1677,7 @@
                     <button type="button" class="venue-map-btn" onclick="openVenueMapModal('groom')" data-i18n="venue_map_btn">
                         📍 লোকেশন ও ম্যাপ দেখুন
                     </button>
-                </div>
+                </div> -->
             </div>
 
             <!-- ডিজাইনার ম্যাপ মডাল (Leaflet Map সহ) -->
